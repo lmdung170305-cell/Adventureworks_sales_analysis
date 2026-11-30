@@ -61,7 +61,7 @@ All figures are computed from the CSV files and can be reproduced with the queri
 .
 ├── data/                                        # Raw and processed dataset files
 ├── docs/                                        # Documentation and visual assets
-│   ├── AdventureWorks_Executive_Business_Review.pptx.pdf.pdf            # Executive summary and insights report
+│   ├── AdventureWorks_Executive_Business_Review.pdf            # Executive summary and insights report
 │   └── screenshots/                             # Dashboard screenshots used in README
 ├── AdventureWorks Sales Analysis.pbix           # Interactive Power BI dashboard
 ├── AdventureWorks_SQL_Analysis.sql              # SQL queries for data exploration & KPIs
