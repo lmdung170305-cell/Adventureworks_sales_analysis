@@ -25,24 +25,47 @@ All figures are computed from the CSV files and can be reproduced with the queri
 | Product Detail | One product against its monthly target, adjusted profit with a price slider, monthly metrics |
 | Customer Detail | Customers and revenue per customer, income and occupation mix, top customers |
 
-![Excel Dashboard](docs/screenshots/excel_dashboard.png)
-![Map](docs/screenshots/map.png)
-![Product Detail](docs/screenshots/product_detail.png)
-![Customer Detail](docs/screenshots/customer_detail.png)
+<p align="center">
+  <img src="docs/screenshots/excel dashboard.png" alt="Excel Dashboard" width="700">
+  <br>
+  <em><b>Page 1 – Excel Dashboard:</b> KPI cards, revenue trend, orders by category, top 10 products, and most ordered/returned product types.</em>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="docs/screenshots/map.png" alt="Map" width="700">
+  <br>
+  <em><b>Page 2 – Map:</b> Geographic distribution of orders by country with interactive continent filters.</em>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="docs/screenshots/product_detail.png" alt="Product Detail" width="700">
+  <br>
+  <em><b>Page 3 – Product Detail:</b> Individual product performance against monthly targets, monthly metrics, and adjusted profit simulation via a price slider.</em>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="docs/screenshots/customer detail.png" alt="Customer Detail" width="700">
+  <br>
+  <em><b>Page 4 – Customer Detail:</b> Customer count, revenue per customer, income and occupation segmentation, and top customers breakdown.</em>
+</p>
 
 ## Repository structure
 
 ```
 .
-├── README.md
-├── data/                 # the nine AdventureWorks CSV files
-├── powerbi/
-│   └── AdventureWorks_Sales_Dashboard.pbix
-├── sql/
-│   └── AdventureWorks_SQL_Analysis.sql   # one query set per dashboard chart
-└── docs/
-    ├── Executive_Handover_Report.pdf     # narrative report (Vietnamese)
-    └── screenshots/
+├── data/                                        # Raw and processed dataset files
+├── docs/                                        # Documentation and visual assets
+│   ├── Executive_Handover_Report.pdf            # Executive summary and insights report
+│   └── screenshots/                             # Dashboard screenshots used in README
+├── AdventureWorks Sales Analysis.pbix           # Interactive Power BI dashboard
+├── AdventureWorks_SQL_Analysis.sql              # SQL queries for data exploration & KPIs
+└── README.md
 ```
 
 ## Getting started
