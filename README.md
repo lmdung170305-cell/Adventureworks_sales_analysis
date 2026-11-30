@@ -26,7 +26,7 @@ All figures are computed from the CSV files and can be reproduced with the queri
 | Customer Detail | Customers and revenue per customer, income and occupation mix, top customers |
 
 <p align="center">
-  <img src="docs/screenshots/excel%20dashboard.png.png" alt="Excel Dashboard" width="700">
+  <img src="docs/screenshots/excel_dashboard.png" alt="Excel Dashboard" width="700">
   <br>
   <em><b>Page 1 – Excel Dashboard:</b> KPI cards, revenue trend, orders by category, top 10 products, and most ordered/returned product types.</em>
 </p>
@@ -50,7 +50,7 @@ All figures are computed from the CSV files and can be reproduced with the queri
 <br>
 
 <p align="center">
-  <img src="docs/screenshots/customer%20detail.png" alt="Customer Detail" width="700">
+  <img src="docs/screenshots/customer_detail.png" alt="Customer Detail" width="700">
   <br>
   <em><b>Page 4 – Customer Detail:</b> Customer count, revenue per customer, income and occupation segmentation, and top customers breakdown.</em>
 </p>
