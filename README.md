@@ -6,7 +6,7 @@ A Power BI dashboard, a SQL Server query set and an executive handover report bu
 
 ## Highlights
 
-All figures are computed from the CSV files and can be reproduced with the queries in `sql/AdventureWorks_SQL_Analysis.sql` (question numbers in brackets). Revenue uses list price (quantity x list price), with no discounts.
+All figures are computed from the CSV files and can be reproduced with the queries in `AdventureWorks_SQL_Analysis.sql` (question numbers in brackets). Revenue uses list price (quantity x list price), with no discounts.
 
 - **Scale:** $24.9M revenue, $10.46M profit (42.0% margin), 25,164 orders, 17,416 customers, 2.17% of units returned [Q1, Q11].
 - **Growth:** $6.40M (2020), $9.32M (2021) and $9.19M in the first six months of 2022, about 3.1x the same months of 2021. Monthly revenue goes from $0.59M (January 2020) to $1.83M (June 2022) [Q2a, Q2b, Q2c].
@@ -61,7 +61,7 @@ All figures are computed from the CSV files and can be reproduced with the queri
 .
 ├── data/                                        # Raw and processed dataset files
 ├── docs/                                        # Documentation and visual assets
-│   ├── Executive_Handover_Report.pdf            # Executive summary and insights report
+│   ├── AdventureWorks_Executive_Business_Review.pptx.pdf.pdf            # Executive summary and insights report
 │   └── screenshots/                             # Dashboard screenshots used in README
 ├── AdventureWorks Sales Analysis.pbix           # Interactive Power BI dashboard
 ├── AdventureWorks_SQL_Analysis.sql              # SQL queries for data exploration & KPIs
@@ -72,7 +72,7 @@ All figures are computed from the CSV files and can be reproduced with the queri
 
 ### Power BI dashboard
 
-1. Open `powerbi/AdventureWorks_Sales_Dashboard.pbix` in Power BI Desktop. It should open with the data already loaded.
+1. Open `AdventureWorks Sales Analysis.pbix` in Power BI Desktop. It should open with the data already loaded.
 2. To refresh from the CSV files, go to **Transform data > Manage parameters** and set the parameter **`Udemy`** to the folder that contains the files in `data/`. Keep the trailing backslash, for example `C:\AdventureWorks\data\`.
 3. The queries read the files by their original names, with spaces (for example `AdventureWorks Sales Data 2020.csv`). Do not rename them.
 4. Click **Refresh**.
